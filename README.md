@@ -1,8 +1,11 @@
 - 👋 Hi, I’m @mattcurts
-- 👀 I’m starting my Software Development journey
-- 👀 I currently know C, Java, Python and Bash
-- 🌱 I’m currently learning graph algorithm and computer architecture
-- 💞️ I’m looking to collaborate on anything.
+- 👀 I’m an aspring Video Engineer
+- 👀 I have worked with the following before
+- *Languages:* C, C++, Java, HTML, CSS, JavaScript, Python, R & MongoDB
+- *Tools:* Linux, Microsoft Office,VS Code, Vim, Git, GitHub, Replit, Postman &  Docker
+- *Frameworks & Libraries:* AngularJS, Express, Ionic, NumPy, Pytest  & Pandas
+  
+- 💞️ I’m looking to collaborate on anything and everything related to video!
 <!--- 
 - 📫
 --->
