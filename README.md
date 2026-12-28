@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Matthew Curtis: video, compression and backend" width="100%">
 </picture>
 
-I'm a software engineering student at the University of Victoria (co-op, expected 2027) and Chair of the Board at the UVic Students' Society. I'm an aspiring video engineer who likes working close to the bytes: codecs, compression and the backends around them. Always up for collaborating on anything video.
+I'm a software engineering student at the University of Victoria (co-op, expected 2027). I'm an aspiring video engineer who likes working close to the bytes: codecs, compression and the backends around them. Always up for collaborating on anything video.
 
 [LinkedIn](https://www.linkedin.com/in/matthew-allen-curtis/)
 
@@ -24,18 +24,8 @@ I'm a software engineering student at the University of Victoria (co-op, expecte
 
 ## Experience
 
-**Full Stack Web Developer (co-op)**, Good Things Consignment, 2025
-- Made point-of-sale views 4× more responsive (AngularJS, Ionic).
-- Built a workflow where AI vision drafts item prices from photos for staff to review (Express, MongoDB).
-
-**Software Developer (co-op)**, Canadian Food Inspection Agency, 2023–2024
-- Worked on [virtool](https://github.com/virtool/virtool), a platform for viral diagnostics from sequencing data: [37 merged pull requests](https://github.com/virtool/virtool/pulls?q=is%3Apr+author%3Amattcurts+is%3Amerged).
-- Migrated data from MongoDB to SQL and wrote pytest suites for core backend paths.
-
-## Leadership
-
-- **Chair of the Board and Lead Director**, UVic Students' Society, 2026 to present.
-- **President, VP Corporate and VP Internal**, UVic Engineering and Computer Science Students' Society, 2023–2026. Grew UVic Engineering Competition participation by 50% and raised $4,500 for the Vancouver Island Children's Health Foundation.
+- **Good Things Consignment**, full stack co-op, 2025: made point-of-sale views 4× faster and built AI-drafted item pricing.
+- **Canadian Food Inspection Agency**, software co-op, 2023–2024: [37 merged pull requests](https://github.com/virtool/virtool/pulls?q=is%3Apr+author%3Amattcurts+is%3Amerged) to [virtool](https://github.com/virtool/virtool), including its MongoDB to SQL migration.
 
 ## Toolbox
 
