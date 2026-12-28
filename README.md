@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Matthew Curtis: video, compression and backend" width="100%">
+  <img src="assets/banner-light.svg" alt="Matthew Allen Curtis: video, compression and backend" width="100%">
 </picture>
 
 ### I make bytes smaller and code faster.
@@ -34,3 +34,7 @@ Aspiring video engineer, studying software engineering at UVic. Always down to c
 **Building apps:** FastAPI, React, React Native (Expo), Express, AngularJS, Ionic, Celery, Convex, Yjs  
 **Data:** PostgreSQL, SQLite (FTS5, sqlite-vec), MongoDB, Redis, Cloudflare R2  
 **Everything else:** Linux, Docker, Git, Make, pytest, Playwright, Fly.io, Claude API
+
+## Off the keyboard
+
+Still debugging, basically. I like working out how a whole system fits together, then fixing the part that keeps breaking.
