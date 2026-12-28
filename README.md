@@ -11,6 +11,7 @@ Aspiring video engineer. I like working close to the bytes: codecs, compression 
 
 - **Custom video codec** (C++): P-frames and motion compensation, decoding 480p at 30 fps in real time.
 - **GZIP from scratch** (C++): LZSS, dynamic Huffman coding with package-merge, and all three DEFLATE block types.
+- **Audio compression** (C): a μ-law encoder and decoder for ARM Cortex-A8, comparing lookup-table and branching versions by cycle count.
 - **[chequeReqHelper](https://github.com/mattcurts/chequeReqHelper)**: fills cheque requisition PDFs in bulk from a spreadsheet, entirely in the browser.
 
 ## Open source
