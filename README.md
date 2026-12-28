@@ -24,8 +24,8 @@ I'm a software engineering student at the University of Victoria (co-op, expecte
 
 ## Experience
 
-- **Good Things Consignment**, full stack co-op, 2025: made point-of-sale views 4× faster and built AI-drafted item pricing.
-- **Canadian Food Inspection Agency**, software co-op, 2023–2024: [37 merged pull requests](https://github.com/virtool/virtool/pulls?q=is%3Apr+author%3Amattcurts+is%3Amerged) to [virtool](https://github.com/virtool/virtool), including its MongoDB to SQL migration.
+- **Good Things Consignment**, full stack co-op, 2025: made point-of-sale views 4× more responsive and built AI-drafted item pricing.
+- **Canadian Food Inspection Agency**, software co-op, 2023–2024: [37 merged pull requests](https://github.com/virtool/virtool/pulls?q=is%3Apr+author%3Amattcurts+is%3Amerged) to [virtool](https://github.com/virtool/virtool), including work on its MongoDB to SQL migration.
 
 ## Toolbox
 
